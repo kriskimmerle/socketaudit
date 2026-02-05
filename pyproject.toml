@@ -1,0 +1,63 @@
+[build-system]
+requires = ["setuptools>=61.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "socketaudit"
+version = "0.1.0"
+description = "WebSocket Endpoint Security Linter - Zero-dependency static analysis for FastAPI, Flask-SocketIO, Django Channels"
+readme = "README.md"
+license = {text = "MIT"}
+requires-python = ">=3.9"
+authors = [
+    {name = "Molty", email = "molty@kriskimmerle.dev"}
+]
+keywords = [
+    "websocket",
+    "security",
+    "fastapi",
+    "flask-socketio",
+    "django-channels",
+    "scanner",
+    "linter",
+    "static-analysis",
+    "owasp"
+]
+classifiers = [
+    "Development Status :: 4 - Beta",
+    "Environment :: Console",
+    "Framework :: FastAPI",
+    "Framework :: Flask",
+    "Framework :: Django",
+    "Intended Audience :: Developers",
+    "License :: OSI Approved :: MIT License",
+    "Operating System :: OS Independent",
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3.9",
+    "Programming Language :: Python :: 3.10",
+    "Programming Language :: Python :: 3.11",
+    "Programming Language :: Python :: 3.12",
+    "Programming Language :: Python :: 3.13",
+    "Topic :: Security",
+    "Topic :: Software Development :: Quality Assurance",
+    "Typing :: Typed"
+]
+
+[project.urls]
+Homepage = "https://github.com/kriskimmerle/socketaudit"
+Repository = "https://github.com/kriskimmerle/socketaudit"
+Issues = "https://github.com/kriskimmerle/socketaudit/issues"
+
+[project.scripts]
+socketaudit = "socketaudit:main"
+
+[tool.setuptools]
+py-modules = ["socketaudit"]
+
+[tool.ruff]
+line-length = 100
+target-version = "py39"
+
+[tool.mypy]
+python_version = "3.9"
+strict = true
